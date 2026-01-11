@@ -1,0 +1,50 @@
+body {
+    background: linear-gradient(45deg, #ff9a9e 0%, #fad0c4 99%, #fad0c4 100%);
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-family: 'Arial', sans-serif;
+    margin: 0;
+}
+
+.cerceve {
+    background-color: rgba(255, 255, 255, 0.9);
+    padding: 40px;
+    border-radius: 30px;
+    text-align: center;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.2);
+    max-width: 350px;
+    animation: suzulme 3s ease-in-out infinite alternate;
+}
+
+h1 {
+    font-family: 'Dancing Script', cursive; /* El yazısı fontu */
+    color: #d63384;
+    font-size: 2.5em;
+    margin-bottom: 20px;
+}
+
+.fotograf-kutusu img {
+    width: 100%;
+    border-radius: 15px;
+    border: 5px solid #fff;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+}
+
+p {
+    color: #555;
+    line-height: 1.6;
+    margin-top: 20px;
+}
+
+.imza {
+    color: #d63384;
+    font-weight: bold;
+    font-size: 1.2em;
+}
+
+@keyframes suzulme {
+    from { transform: translateY(0); }
+    to { transform: translateY(-10px); }
+}
